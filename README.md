@@ -5,12 +5,12 @@
 Agentic AI Engineer working at Zendesk, with a background in NLP, LLM applications, and machine learning.
 
 <p align="center">
-  <a href="https://linkedin.com/in/koenvannisselroij">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://koenvannisselroij.com">
+    <img alt="Portfolio" src="https://img.shields.io/badge/Personal%20Website-294536?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://koen-vannisselroij.github.io/Koen-Vannisselroij/">
-    <img alt="Online CV" src="https://img.shields.io/badge/Online%20CV-374151?style=for-the-badge" />
+  &nbsp;
+  <a href="https://linkedin.com/in/koenvannisselroij">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-294536?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
